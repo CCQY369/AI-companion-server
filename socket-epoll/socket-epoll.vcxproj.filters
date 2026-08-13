@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="c.cpp" />
+    <ClCompile Include="Client.cpp" />
+    <ClCompile Include="s.cpp" />
+    <ClCompile Include="Server.cpp" />
+    <ClCompile Include="Socket.cpp" />
+    <ClCompile Include="ThreadPool.cpp" />
+    <ClCompile Include="LLMrequese.cpp" />
+    <ClCompile Include="DBManager.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Client.h" />
+    <ClInclude Include="Server.h" />
+    <ClInclude Include="Socket.h" />
+    <ClInclude Include="ThreadPool.h" />
+    <ClInclude Include="httplib.h" />
+    <ClInclude Include="json.hpp" />
+    <ClInclude Include="LLMrequese.h" />
+    <ClInclude Include="DBManager.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="config.json" />
+  </ItemGroup>
+</Project>
